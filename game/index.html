@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdant Terrace — 6 Herbs, 4 Seasons, 12 Apothecary Orders</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; height: 100%; overflow: hidden; background: #241a0c;
+    font-family: Georgia, "Times New Roman", serif; color: #f7ead0;
+  }
+  #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  #frame { position: relative; width: 1280px; height: 720px; flex: 0 0 auto; transform-origin: center center;
+    box-shadow: 0 18px 60px rgba(0,0,0,.55); border-radius: 6px; overflow: hidden; }
+  canvas#game { position: absolute; inset: 0; width: 1280px; height: 720px; display: block; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="stage"><div id="frame"><canvas id="game" width="1280" height="720"></canvas></div></div>
+<script>
+  // Fit the 1280x720 stage into any desktop window, keeping the aspect.
+  function fitStage() {
+    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    document.getElementById('frame').style.transform = 'scale(' + s + ')';
+  }
+  window.addEventListener('resize', fitStage);
+  fitStage();
+</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

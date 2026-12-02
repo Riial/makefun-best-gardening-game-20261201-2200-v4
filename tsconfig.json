@@ -1,0 +1,1 @@
+{"compilerOptions":{"declaration":false,"forceConsistentCasingInFileNames":true,"lib":["ES2022","DOM"],"module":"ESNext","moduleResolution":"bundler","noUncheckedIndexedAccess":true,"outDir":"game/src","rootDir":"src","sourceMap":false,"strict":true,"target":"ES2022"},"include":["src"]}
